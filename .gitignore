@@ -1,0 +1,61 @@
+# Secrets & keys — NEVER commit
+*.env
+.env
+.env.*
+secrets/
+secrets/*
+*.token
+*_TOKEN=*
+*_API_KEY=*
+*-token*
+*-session*
+
+# Embedding cache (large, auto-rebuilt)
+.recall_cache/
+*.bin
+*.gguf
+
+# Sandbox outputs
+sandbox/outputs/
+sandbox/logs/
+/tmp/
+
+# Logs
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime state
+state/
+.pids/
+*.pid
+
+# Sensitive memory content
+memory/*session*
+memory/*auth*
+memory/*credentials*
+memory/*password*
+
+# Workspace trash
+.trash/
+.trash/*

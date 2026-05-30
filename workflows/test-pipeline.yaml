@@ -1,0 +1,9 @@
+name: test-pipeline
+steps:
+  - name: recall_memory
+    tool: exec
+    command: python3 /home/mi/.openclaw/workspace/tools/recall.py "тест компьютер управление" --limit 1
+    output: memory_hit
+  - name: show_result
+    tool: exec
+    command: echo "Workflow found: {memory_hit}"
